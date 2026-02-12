@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+    background: linear-gradient(270deg, 
+        #ff9a9e, 
+        #fad0c4, 
+        #fbc2eb, 
+        #a6c1ee, 
+        #ffecd2, 
+        #fcb69f);
+    background-size: 1200% 1200%;
+    animation: gradientMove 15s ease infinite;
+    color: white;
+}
+
+/* Moving Gradient Animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    backdrop-filter: blur(10px);
+}
+
+.hidden {
+    display: none;
+}
+
+/* Headings */
+h1 {
+    font-size: 3rem;
+    background: linear-gradient(90deg, #ff3366, #ffcc00, #33ccff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+p {
+    max-width: 700px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+button {
+    margin-top: 25px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(45deg, #ff3366, #ffcc00);
+    color: white;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #33ccff, #ff66cc);
+}
+
+/* Highlight Text */
+.highlight {
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+    animation: pulse 1.5s infinite;
+}
+
+.highlight-big {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffcc00;
+    text-shadow: 0 0 15px #ff3366;
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Final Glow */
+.final h1 {
+    font-size: 3rem;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 40px #ffcc00; }
+}
+
+/* Floating Hearts */
+.hearts {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    pointer-events: none;
+}
+
+.heart {
+    position: absolute;
+    font-size: 20px;
+    animation: float 6s linear forwards;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
